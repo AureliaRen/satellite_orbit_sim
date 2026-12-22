@@ -1,0 +1,8 @@
+# 卫星轨道模拟与碰撞预警系统 —— 依赖清单
+# 实测环境：Python 3.12 / numpy 2.4.6 / scipy 1.17.1 / matplotlib 3.10.9
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+
+# 可选：仅 capture_gui.py（运行截图脚本）需要
+Pillow>=10.0

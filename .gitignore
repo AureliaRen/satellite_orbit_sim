@@ -1,0 +1,23 @@
+# Python 构建产物
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本地 AI 工具配置（含本机绝对路径，不入库）
+.claude/
+
+# 内部审查过程文件（不对外发布）
+_review_phase*.md
+
+# 从报告 docx 反解出的图片（可能含个人信息，不入库）
+screenshots/_docx_image*.png
+
+# 报告与课程模板（含姓名/学号/课程材料，是否公开由作者决定；需要时 git add -f）
+*.docx
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
